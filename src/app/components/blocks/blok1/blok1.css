@@ -1,0 +1,43 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.person {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.35);
+}
+
+.role {
+  font-size: 14px;
+  color: #9aa8b5;
+  margin-bottom: 6px;
+}
+
+.name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+hr{
+  border: none; /* standaard lijn weghalen */
+  height: 1px; /* dikte van de lijn */
+  background: rgba(255, 255, 255, 0.13); /* kleur */
+  margin: 2px 0; /* ruimte erboven en eronder */
+  border-radius: 2px; /* optioneel, afgeronde randen */
+}
+
+.title{
+  margin: 15px 0 15px;
+}
+@media screen and (width > 1900px) {
+  .role{
+    font-size: 20px;
+  }
+  .name{
+    font-size: 28px;
+  }
+}

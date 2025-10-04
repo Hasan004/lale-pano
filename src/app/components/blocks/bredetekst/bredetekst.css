@@ -1,0 +1,39 @@
+.hadith {
+  background: #1a2537;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+p {
+  margin: 0;
+  font-size: 14px;
+  color: #cfe3f5;
+}
+
+hr{
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.13);
+  margin: 2px 0;
+  border-radius: 2px;
+}
+
+.title{
+  margin: 5px 0 15px;
+}
+
+@media screen and (width > 1900px) {
+  h3 {
+    margin: 0 0 8px;
+    font-size: 28px;
+  }
+  p{
+    font-size: 22px;
+  }
+}

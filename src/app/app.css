@@ -1,0 +1,25 @@
+.parent {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: auto 1fr 1fr auto auto; /* rij 1 en 5 passen aan content, middelste rijen flexibel */
+  gap: 15px;
+  margin: 15px;
+  align-items: stretch; /* ✅ alle grid-items vullen de volledige hoogte van hun rij */
+}
+
+.div1 {
+  grid-area: 1 / 1 / 2 / 7;
+}
+.div2 {
+  grid-area: 2 / 1 / 5 / 3;
+}
+.div3 {
+  grid-area: 2 / 3 / 5 / 5;
+}
+.div4 {
+  grid-area: 2 / 5 / 5 / 7;
+}
+.div5 {
+  grid-area: 5 / 1 / 6 / 7;
+}
+

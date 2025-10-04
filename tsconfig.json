@@ -3,11 +3,12 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "strict": true,
+    "strict": false,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
+    "lib": ["es2018", "dom"],  // ← voeg "dom" toe
     "skipLibCheck": true,
     "isolatedModules": true,
     "experimentalDecorators": true,

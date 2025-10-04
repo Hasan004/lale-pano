@@ -1,1 +1,38 @@
 /* You can add global styles to this file, and also import other style files */
+html, body {
+  /*height: 100%;*/
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /*overflow: hidden; !* voorkomt scrollen *!*/
+  background: #0f1722;
+  color:#e6f0f8;
+  font-family: Arial;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.panel {
+  background: #1a2537;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  height: 67vh;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+@media screen and (width > 1900px) {
+  .panel {
+    padding: 24px;
+  }
+
+  .panel h2 {
+    font-size: 30px;
+  }
+}

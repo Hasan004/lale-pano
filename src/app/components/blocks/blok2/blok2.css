@@ -1,0 +1,62 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px ;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0,0,0,0.35);
+}
+
+.name{
+  font-size: 16px;
+}
+
+.meta .sub {
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.score {
+  min-width: 50px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+  color: #fff;
+}
+
+.score.g {
+  background: linear-gradient(180deg, #2f8050, #2b6b4a);
+}
+
+.score.b {
+  background: linear-gradient(180deg, #a42b2b, #882323);
+}
+
+hr{
+  border: none; /* standaard lijn weghalen */
+  height: 1px; /* dikte van de lijn */
+  background: rgba(255, 255, 255, 0.13); /* kleur */
+  margin: 2px 0; /* ruimte erboven en eronder */
+  border-radius: 2px; /* optioneel, afgeronde randen */
+}
+
+.title{
+  margin: 10px 0 15px;
+}
+
+@media screen and (width > 1900px) {
+  .name{
+    font-size: 24px;
+  }
+  .score{
+    font-size: 24px;
+  }
+}
